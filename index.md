@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Home
-description: Informática, redes, domótica, y tecnología en general.
+title: Inicio
+description: Informática, redes, domótica y tecnología en general.
 ---
 
 <section class="hero">
@@ -17,11 +17,13 @@ description: Informática, redes, domótica, y tecnología en general.
     </h1>
 
     <p class="hero-description">
-     Bienvenidos a Smart Bó!. Acá aprenderemos juntos sobre informática, redes, domótica, y tecnología en general, y como afecta nuestras vidas. Aprendamos juntos!
+     Bienvenidos a Smart Bó!. 
+     Acá aprenderemos juntos sobre informática, redes, domótica, y tecnología en general, y como afecta nuestras vidas. 
+     Aprendamos juntos!
     </p>
 
     <a href="#latest" class="primary-button">
-      Mirá los artículos →
+      Explorá los artículos →
     </a>
 
   </div>
@@ -32,12 +34,17 @@ description: Informática, redes, domótica, y tecnología en general.
 
     <div class="section-heading">
       <div>
-        <span class="eyebrow">THE BLOG</span>
-        <h2>Latest articles</h2>
+        <span class="eyebrow">EL BLOG</span>
+        <h2>Últimos artículos</h2>
       </div>
 
       <span class="article-count">
-        {{ site.posts | size }} articles
+        {{ site.posts | size }}
+        {% if site.posts.size == 1 %}
+          artículo
+        {% else %}
+          artículos
+        {% endif %}
       </span>
     </div>
 
@@ -48,7 +55,9 @@ description: Informática, redes, domótica, y tecnología en general.
         <article class="article-card">
 
           <div class="article-meta">
-            <span>{{ post.date | date: "%b %d, %Y" }}</span>
+            <span>
+              {% include date-es.html date=post.date %}
+            </span>
 
             {% if post.categories.size > 0 %}
               <span class="category">
@@ -70,7 +79,7 @@ description: Informática, redes, domótica, y tecnología en general.
 
           <a class="read-more"
              href="{{ post.url | relative_url }}">
-            Read article →
+            Leer artículo →
           </a>
 
         </article>
@@ -80,7 +89,7 @@ description: Informática, redes, domótica, y tecnología en general.
       {% if site.posts.size == 0 %}
 
         <p class="empty-state">
-          Los primeros articulos se vienen!.
+              Los primeros articulos se vienen!
         </p>
 
       {% endif %}
@@ -91,7 +100,7 @@ description: Informática, redes, domótica, y tecnología en general.
 
 <section class="about-strip">
   <div class="container">
-    <h2>Seamos curiosos, seamos _smart_.</h2>
+     <h2>Seamos curiosos, seamos _smart_.</h2>
     <p>
       La tecnología no para de cambiar.
       No paremos de aprender.
