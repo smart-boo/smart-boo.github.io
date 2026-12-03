@@ -1,13 +1,13 @@
 title: "Smart Bó"
 description: "La tecnología nos rodea constantemente, y afecta nuestras vidas de formas positivas, negativas, interesantes y fascinantes, por lo que no haría mal entender un poco mas de como funciona y cómo nos afecta. Aprendé junto a mi como funciona tu PC, como funcionan las redes, como funciona la domótica, y mucho mas en el maravilloso mundo de la tecnología."
+
 url: "https://smart-boo.github.io"
 baseurl: ""
 
-author: Mateo Jaunsolo Perazzo
-  name: "Smart Bó"
+author: "Smart Bó"
 
-lang: es
-timezone: America/Montevideo
+lang: "es"
+timezone: "America/Montevideo"
 
 markdown: kramdown
 highlighter: rouge
