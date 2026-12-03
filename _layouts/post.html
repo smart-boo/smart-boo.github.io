@@ -11,12 +11,20 @@ layout: default
   <h1>{{ page.title }}</h1>
 
   <div class="article-meta">
-    <span>{{ page.date | date: "%B %d, %Y" }}</span>
+    <span>
+      {% include date-es.html date=page.date %}
+    </span>
     <span>{{ site.author }}</span>
   </div>
 
   <hr style="border: 0; border-top: 1px solid var(--border); margin: 30px 0;">
 
   {{ content }}
+
+  <hr style="border: 0; border-top: 1px solid var(--border); margin: 30px 0;">
+
+  <a href="{{ '/' | relative_url }}">
+    ← Volver al inicio
+  </a>
 
 </article>
